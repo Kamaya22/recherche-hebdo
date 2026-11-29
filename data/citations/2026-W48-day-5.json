@@ -1,0 +1,57 @@
+{
+  "week": "2026-W48",
+  "day": 5,
+  "theme": "The skin microbiome — how resident bacteria shape eczema, acne, wound healing and immune tone",
+  "citations": [
+    {
+      "source_id": "burns-trauma",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2024,
+      "url": "https://doi.org/10.1093/burnst/tkad059",
+      "title": "The role of the skin microbiome in wound healing"
+    },
+    {
+      "source_id": "biochemical-society-transactions",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2023,
+      "url": "https://doi.org/10.1042/BST20220216",
+      "title": "The dynamic balance of the skin microbiome across the lifespan"
+    },
+    {
+      "source_id": "skin-health-and-disease",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2024,
+      "url": "https://doi.org/10.1002/ski2.399",
+      "title": "Understanding and treating diabetic foot ulcers: Insights into the role of cutaneous microbiota and innovative therapies"
+    },
+    {
+      "source_id": "npj-biofilms-microbiomes",
+      "location": "text",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41522-024-00518-4",
+      "title": "Cutibacterium acnes supernatant reduces Pseudomonas aeruginosa biofilm formation via T3SS downregulation"
+    },
+    {
+      "source_id": "frontiers-in-aging",
+      "location": "text",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2025,
+      "url": "https://doi.org/10.3389/fragi.2025.1644012",
+      "title": "Aging-dependent skin microbiome alterations across body sites in a United Kingdom cohort"
+    }
+  ]
+}
