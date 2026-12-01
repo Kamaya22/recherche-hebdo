@@ -1,0 +1,47 @@
+{
+  "week": "2026-W48",
+  "day": 6,
+  "theme": "The skin microbiome — how resident bacteria shape eczema, acne, wound healing and immune tone",
+  "citations": [
+    {
+      "source_id": "ijms",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/ijms22189846",
+      "title": "A Journey on the Skin Microbiome: Pitfalls and Opportunities"
+    },
+    {
+      "source_id": "microorganisms",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2023,
+      "url": "https://doi.org/10.3390/microorganisms11051222",
+      "title": "The Skin Microbiome: Current Techniques, Challenges, and Future Directions"
+    },
+    {
+      "source_id": "environmental-microbiology",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2022,
+      "url": "https://doi.org/10.1111/1462-2920.15945",
+      "title": "Towards standardized and reproducible research in skin microbiomes"
+    },
+    {
+      "source_id": "journal-of-investigative-dermatology",
+      "location": "text",
+      "evidence_type": "to-verify",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2021,
+      "url": null,
+      "title": "Challenges in Developing a Human Model System for Skin Microbiome Research"
+    }
+  ]
+}
