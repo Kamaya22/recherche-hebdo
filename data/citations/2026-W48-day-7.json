@@ -1,0 +1,37 @@
+{
+  "week": "2026-W48",
+  "day": 7,
+  "theme": "The skin microbiome — how resident bacteria shape eczema, acne, wound healing and immune tone",
+  "citations": [
+    {
+      "source_id": "nature-reviews-microbiology",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41579-025-01211-9",
+      "title": "The human skin microbiome: from metagenomes to therapeutics"
+    },
+    {
+      "source_id": "clinical-cosmetic-investigational-dermatology",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2025,
+      "url": "https://www.dovepress.com/article/download/110045",
+      "title": "Skin Microbiome in Health and Disease: Mechanisms and Emerging Therapeutic Strategies"
+    },
+    {
+      "source_id": "imetaomics",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2025,
+      "url": "https://doi.org/10.1002/imo2.70012",
+      "title": "Skin microbiome engineering: Challenges and opportunities in skin diseases treatment"
+    }
+  ]
+}
