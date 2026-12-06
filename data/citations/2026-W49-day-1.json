@@ -1,0 +1,27 @@
+{
+  "week": "2026-W49",
+  "day": 1,
+  "theme": "Algorithmic content moderation",
+  "citations": [
+    {
+      "source_id": "big-data-society",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2020,
+      "url": "https://doi.org/10.1177/2053951719897945",
+      "title": "Algorithmic content moderation: Technical and political challenges in the automation of platform governance"
+    },
+    {
+      "source_id": "pacm-human-computer-interaction",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "unknown",
+      "year": 2022,
+      "url": "https://doi.org/10.1145/3512929",
+      "title": "Comparing the Perceived Legitimacy of Content Moderation Processes: Contractors, Algorithms, Expert Panels, and Digital Juries"
+    }
+  ]
+}
