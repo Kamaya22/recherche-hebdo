@@ -1,0 +1,37 @@
+{
+  "week": "2026-W49",
+  "day": 2,
+  "theme": "Algorithmic content moderation",
+  "citations": [
+    {
+      "source_id": "acm-computing-surveys",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2018,
+      "url": "https://doi.org/10.1145/3232676",
+      "title": "A Survey on Automatic Detection of Hate Speech in Text"
+    },
+    {
+      "source_id": "journal-online-trust-safety",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2021,
+      "url": "https://tsjournal.org/index.php/jots/article/view/24",
+      "title": "An Overview of Perceptual Hashing"
+    },
+    {
+      "source_id": "icwsm-aaai",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2024,
+      "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/31358",
+      "title": "Watch Your Language: Investigating Content Moderation with Large Language Models"
+    }
+  ]
+}
