@@ -1,0 +1,37 @@
+{
+  "week": "2026-W49",
+  "day": 3,
+  "theme": "Algorithmic content moderation",
+  "citations": [
+    {
+      "source_id": "acl-anthology",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2019,
+      "url": "https://aclanthology.org/P19-1163/",
+      "title": "The Risk of Racial Bias in Hate Speech Detection"
+    },
+    {
+      "source_id": "chi-acm",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3706598.3713150",
+      "title": "Who Should Set the Standards? Analysing Censored Arabic Content on Facebook during the Palestine-Israel Conflict"
+    },
+    {
+      "source_id": "aies-aaai",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2024,
+      "url": "https://ojs.aaai.org/index.php/AIES/article/view/31744",
+      "title": "Operationalizing Content Moderation \"Accuracy\" in the Digital Services Act"
+    }
+  ]
+}
