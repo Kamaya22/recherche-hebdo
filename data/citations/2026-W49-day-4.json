@@ -1,0 +1,37 @@
+{
+  "week": "2026-W49",
+  "day": 4,
+  "theme": "Algorithmic content moderation",
+  "citations": [
+    {
+      "source_id": "chi-acm",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2021,
+      "url": "https://ischool.utexas.edu/ml/papers/steiger-chi21.pdf",
+      "title": "The Psychological Well-Being of Content Moderators: The Emotional Labor of Commercial Moderation and Avenues for Improving Support"
+    },
+    {
+      "source_id": "hicss-proceedings",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2023,
+      "url": "https://scholarspace.manoa.hawaii.edu/items/231cdceb-ec1f-43f5-b733-b925cb1a59d1",
+      "title": "\"We Care About the Internet; We Care About Everything\": Understanding Social Media Content Moderators' Mental Models and Support Needs"
+    },
+    {
+      "source_id": "cyberpsychology-journal",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2023,
+      "url": "https://cyberpsychology.eu/article/view/33166",
+      "title": "The Psychological Impacts of Content Moderation on Content Moderators: A Qualitative Study"
+    }
+  ]
+}
