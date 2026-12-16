@@ -1,0 +1,37 @@
+{
+  "week": "2026-W49",
+  "day": 6,
+  "theme": "Algorithmic content moderation",
+  "citations": [
+    {
+      "source_id": "arxiv",
+      "location": "todays-readings",
+      "evidence_type": "preprint",
+      "peer_reviewed": false,
+      "open_access": "open",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.14223",
+      "title": "Research Opportunities and Challenges of the EU's Digital Services Act"
+    },
+    {
+      "source_id": "journal-of-media-law",
+      "location": "todays-readings",
+      "evidence_type": "perspective",
+      "peer_reviewed": true,
+      "open_access": "unknown",
+      "year": 2025,
+      "url": "https://www.tandfonline.com/doi/full/10.1080/17577632.2025.2491806",
+      "title": "Defining the boundaries of journalism and news publishers: implications of the Online Safety Act 2023 for the public interest and media freedom"
+    },
+    {
+      "source_id": "boston-university-law-review",
+      "location": "todays-readings",
+      "evidence_type": "perspective",
+      "peer_reviewed": false,
+      "open_access": "open",
+      "year": 2023,
+      "url": "https://www.bu.edu/bulawreview/files/2023/10/CITRON.pdf",
+      "title": "How to Fix Section 230"
+    }
+  ]
+}
