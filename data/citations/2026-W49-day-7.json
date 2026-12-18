@@ -1,0 +1,37 @@
+{
+  "week": "2026-W49",
+  "day": 7,
+  "theme": "Algorithmic content moderation",
+  "citations": [
+    {
+      "source_id": "big-data-society",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2020,
+      "url": "https://doi.org/10.1177/2053951719897945",
+      "title": "Algorithmic content moderation: Technical and political challenges in the automation of platform governance"
+    },
+    {
+      "source_id": "acl-anthology",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2019,
+      "url": "https://aclanthology.org/P19-1163/",
+      "title": "The Risk of Racial Bias in Hate Speech Detection"
+    },
+    {
+      "source_id": "arxiv",
+      "location": "todays-readings",
+      "evidence_type": "preprint",
+      "peer_reviewed": false,
+      "open_access": "open",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.14223",
+      "title": "Research Opportunities and Challenges of the EU's Digital Services Act"
+    }
+  ]
+}
