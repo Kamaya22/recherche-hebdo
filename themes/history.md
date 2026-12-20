@@ -28,3 +28,4 @@ Format : `- <YYYY-Www> — Theme title`
 - 2026-W47 — The economics and sociology of remote work — productivity, inequality, and the reshaping of cities after the shift to hybrid work
 - 2026-W48 — The skin microbiome — how resident bacteria shape eczema, acne, wound healing and immune tone
 - 2026-W49 — Algorithmic content moderation — how platforms detect harmful content at scale, and the trade-offs between automation, speech and human oversight
+- 2026-W51 — The physics and sociology of traffic — why jams form, how self-driving cars might change congestion, and what traffic reveals about collective behavior

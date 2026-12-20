@@ -1,0 +1,27 @@
+{
+  "week": "2026-W51",
+  "day": 1,
+  "theme": "The physics and sociology of traffic",
+  "citations": [
+    {
+      "source_id": "new-journal-of-physics",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2008,
+      "url": "https://doi.org/10.1088/1367-2630/10/3/033001",
+      "title": "Traffic jams without bottlenecks—experimental evidence for the physical mechanism of the formation of a jam"
+    },
+    {
+      "source_id": "reviews-of-modern-physics",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2001,
+      "url": "https://doi.org/10.1103/RevModPhys.73.1067",
+      "title": "Traffic and related self-driven many-particle systems"
+    }
+  ]
+}
