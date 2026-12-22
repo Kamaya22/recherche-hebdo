@@ -1,0 +1,37 @@
+{
+  "week": "2026-W51",
+  "day": 2,
+  "theme": "The physics and sociology of traffic",
+  "citations": [
+    {
+      "source_id": "phil-trans-r-soc-a",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "unknown",
+      "year": 2010,
+      "url": "https://doi.org/10.1098/rsta.2010.0205",
+      "title": "Traffic jams: dynamics and control"
+    },
+    {
+      "source_id": "proc-r-soc-a",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "unknown",
+      "year": 1955,
+      "url": "https://doi.org/10.1098/rspa.1955.0089",
+      "title": "On kinematic waves II: A theory of traffic flow on long crowded roads"
+    },
+    {
+      "source_id": "physical-review-e",
+      "location": "text",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "unknown",
+      "year": 2009,
+      "url": "https://doi.org/10.1103/PhysRevE.80.046205",
+      "title": "Exciting traffic jams: Nonlinear phenomena behind traffic jam formation on highways"
+    }
+  ]
+}
