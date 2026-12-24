@@ -1,0 +1,47 @@
+{
+  "week": "2026-W51",
+  "day": 3,
+  "theme": "The physics and sociology of traffic",
+  "citations": [
+    {
+      "source_id": "transportation-research-part-b",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2007,
+      "url": "https://doi.org/10.1016/j.trb.2006.02.011",
+      "title": "Relation Between Traffic Density and Capacity Drop at Three Freeway Bottlenecks"
+    },
+    {
+      "source_id": "american-economic-review",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2011,
+      "url": "https://doi.org/10.1257/aer.101.6.2616",
+      "title": "The Fundamental Law of Road Congestion: Evidence from US Cities"
+    },
+    {
+      "source_id": "transportation-research-part-b",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.trb.2023.102832",
+      "title": "Bibliometric Analysis and Systematic Literature Review of the Traffic Paradoxes (1968-2022)"
+    },
+    {
+      "source_id": "transportation-science",
+      "location": "text",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2005,
+      "url": "https://doi.org/10.1287/trsc.1050.0127",
+      "title": "On a Paradox of Traffic Planning"
+    }
+  ]
+}
