@@ -1,0 +1,37 @@
+{
+  "week": "2026-W51",
+  "day": 4,
+  "theme": "The physics and sociology of traffic",
+  "citations": [
+    {
+      "source_id": "journal-of-safety-research",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "unknown",
+      "year": 2025,
+      "url": "https://research.usc.edu.au/esploro/outputs/journalArticle/What-drives-road-rage-A-systematic/991136606202621",
+      "title": "What drives road rage? A systematic review on the psychological correlates of aggressive driving behavior"
+    },
+    {
+      "source_id": "transport-reviews",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2020,
+      "url": "https://eprints.whiterose.ac.uk/148610/16/final%20vo.pdf",
+      "title": "Commuting and wellbeing: a critical overview of the literature with implications for policy and future research"
+    },
+    {
+      "source_id": "transportation-research-part-f",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2006,
+      "url": "https://lahers.hmu.gr/wp-content/uploads/sites/67/2016/01/Cross-cultural-differences-in-driving-behaviours-A-comparison-of-six-countries.pdf",
+      "title": "Cross-cultural differences in driving behaviours: a comparison of six countries"
+    }
+  ]
+}
