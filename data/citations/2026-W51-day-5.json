@@ -1,0 +1,47 @@
+{
+  "week": "2026-W51",
+  "day": 5,
+  "theme": "The physics and sociology of traffic",
+  "citations": [
+    {
+      "source_id": "transportation-research-part-c",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2018,
+      "url": "https://arxiv.org/pdf/1705.01693.pdf",
+      "title": "Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments"
+    },
+    {
+      "source_id": "ieee-control-systems",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2404.15533",
+      "title": "Design, Preparation, and Execution of the 100-AV Field Test for the CIRCLES Consortium"
+    },
+    {
+      "source_id": "ieee-transactions-intelligent-transportation-systems",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2020,
+      "url": "https://arxiv.org/pdf/1905.02108.pdf",
+      "title": "Are commercially implemented adaptive cruise control systems string stable?"
+    },
+    {
+      "source_id": "ieee-control-systems",
+      "location": "text",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2402.17050",
+      "title": "Reinforcement Learning Based Oscillation Dampening: Scaling up Single-Agent RL algorithms to a 100 AV highway field operational test"
+    }
+  ]
+}
