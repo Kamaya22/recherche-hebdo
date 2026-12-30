@@ -1,0 +1,37 @@
+{
+  "week": "2026-W51",
+  "day": 6,
+  "theme": "The physics and sociology of traffic",
+  "citations": [
+    {
+      "source_id": "plos-one",
+      "location": "todays-readings",
+      "evidence_type": "primary-study",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2021,
+      "url": "https://doi.org/10.1371/journal.pone.0253881",
+      "title": "Quantifying responses to changes in the jurisdiction of a congestion charge: A study of the London western extension"
+    },
+    {
+      "source_id": "national-academies-press",
+      "location": "todays-readings",
+      "evidence_type": "guideline",
+      "peer_reviewed": false,
+      "open_access": "open",
+      "year": 2011,
+      "url": "https://onlinepubs.trb.org/onlinepubs/sr/sr303King.pdf",
+      "title": "Remediating Inequity in Transportation Finance"
+    },
+    {
+      "source_id": "journal-of-transport-and-health",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.jth.2025.101984",
+      "title": "Policy measures to reduce road congestion: What worked?"
+    }
+  ]
+}
