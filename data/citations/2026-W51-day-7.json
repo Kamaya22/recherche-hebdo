@@ -1,0 +1,37 @@
+{
+  "week": "2026-W51",
+  "day": 7,
+  "theme": "The physics and sociology of traffic",
+  "citations": [
+    {
+      "source_id": "annual-review-control-robotics-autonomous-systems",
+      "location": "todays-readings",
+      "evidence_type": "review",
+      "peer_reviewed": true,
+      "open_access": "unknown",
+      "year": 2025,
+      "url": "https://doi.org/10.1146/annurev-control-030123-015145",
+      "title": "Modeling, Monitoring, and Controlling Road Traffic Using Vehicles to Sense and Act"
+    },
+    {
+      "source_id": "nber-working-papers",
+      "location": "todays-readings",
+      "evidence_type": "preprint",
+      "peer_reviewed": false,
+      "open_access": "open",
+      "year": 2025,
+      "url": "https://www.nber.org/papers/w33584",
+      "title": "The Network-Wide Effects of Congestion Pricing: Evidence from New York City"
+    },
+    {
+      "source_id": "quanta-magazine",
+      "location": "todays-readings",
+      "evidence_type": "perspective",
+      "peer_reviewed": false,
+      "open_access": "open",
+      "year": 2020,
+      "url": "https://www.quantamagazine.org/complexity-scientist-beats-traffic-jams-through-adaptation-20200928/",
+      "title": "Complexity Scientist Beats Traffic Jams Through Adaptation"
+    }
+  ]
+}
